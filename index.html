@@ -1,0 +1,737 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description"
+    content="Website edukasi modern tentang Dampak Revolusi Industri 4.0 terhadap Teknologi Informasi dan Jaringan untuk siswa." />
+  <title>Revolusi Industri 4.0 | Teknologi Informasi & Jaringan</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Outfit:wght@400;600;700;800&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+
+<body>
+
+  <!-- ===================== NAVBAR ===================== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <div class="nav-logo">
+        <span class="logo-icon">⚙️</span>
+        <span class="logo-text">Industri <span class="accent">4.0</span></span>
+      </div>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-menu" id="nav-menu">
+        <li><a href="#beranda" class="nav-link active">Beranda</a></li>
+        <li><a href="#ai-cloud" class="nav-link">AI & Cloud</a></li>
+        <li><a href="#kerja-digital" class="nav-link">Kerja Digital</a></li>
+        <li><a href="#cybercrime" class="nav-link">Cyber Crime</a></li>
+        <li><a href="#keamanan" class="nav-link">Keamanan</a></li>
+        <li><a href="#infografis" class="nav-link">Infografis</a></li>
+        <li><a href="#kesimpulan" class="nav-link">Kesimpulan</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ===================== HERO / BERANDA ===================== -->
+  <section class="hero" id="beranda">
+    <div class="hero-bg-shapes">
+      <div class="shape shape-1"></div>
+      <div class="shape shape-2"></div>
+      <div class="shape shape-3"></div>
+    </div>
+    <div class="container hero-content">
+      <div class="hero-badge">📚 Materi Proyek Sejarah Perkembangan Teknologi</div>
+      <h1 class="hero-title">Perkembangan Teknologi<br /><span class="gradient-text">dari Masa Kerajaan hingga
+          Reformasi</span></h1>
+      <p class="hero-subtitle">
+        Dari mulai alat batu hingga kecerdasan buatan — pelajari bagaimana <strong>Revolusi Industri 4.0</strong>
+        mengubah
+        cara dunia bekerja, berkomunikasi, dan berinovasi di era modern.
+      </p>
+      <div class="hero-cards">
+        <div class="hero-card" onclick="scrollToSection('ai-cloud')">
+          <span class="hcard-icon">🤖</span>
+          <span class="hcard-label">AI & Cloud</span>
+        </div>
+        <div class="hero-card" onclick="scrollToSection('kerja-digital')">
+          <span class="hcard-icon">💼</span>
+          <span class="hcard-label">Kerja Digital</span>
+        </div>
+        <div class="hero-card" onclick="scrollToSection('cybercrime')">
+          <span class="hcard-icon">🛡️</span>
+          <span class="hcard-label">Cyber Crime</span>
+        </div>
+        <div class="hero-card" onclick="scrollToSection('keamanan')">
+          <span class="hcard-icon">🔒</span>
+          <span class="hcard-label">Keamanan Net</span>
+        </div>
+      </div>
+      <div class="hero-timeline">
+        <h3>Linimasa Teknologi Indonesia</h3>
+        <div class="timeline-track">
+          <div class="tl-item">
+            <div class="tl-dot"></div>
+            <div class="tl-content">
+              <strong>Masa Kerajaan</strong>
+              <p>Komunikasi lewat utusan & surat daun lontar</p>
+            </div>
+          </div>
+          <div class="tl-item">
+            <div class="tl-dot"></div>
+            <div class="tl-content">
+              <strong>Kolonial (1800-an)</strong>
+              <p>Telegraf & percetakan mulai dikenal</p>
+            </div>
+          </div>
+          <div class="tl-item">
+            <div class="tl-dot"></div>
+            <div class="tl-content">
+              <strong>Kemerdekaan (1945)</strong>
+              <p>Radio sebagai media komunikasi utama</p>
+            </div>
+          </div>
+          <div class="tl-item">
+            <div class="tl-dot"></div>
+            <div class="tl-content">
+              <strong>Reformasi (1998+)</strong>
+              <p>Internet & ponsel mulai meluas ke masyarakat</p>
+            </div>
+          </div>
+          <div class="tl-item active">
+            <div class="tl-dot"></div>
+            <div class="tl-content">
+              <strong>Era 4.0 (Kini)</strong>
+              <p>AI, IoT, Cloud, Big Data dominasi kehidupan</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== AI & CLOUD COMPUTING ===================== -->
+  <section class="section bg-light" id="ai-cloud">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">🤖 Teknologi Masa Depan</span>
+        <h2 class="section-title">Dampak <span class="accent">AI</span> dan <span class="accent">Cloud Computing</span>
+        </h2>
+        <p class="section-desc">Dua pilar utama yang mendorong transformasi digital di seluruh dunia</p>
+      </div>
+
+      <div class="two-col">
+        <!-- AI Card -->
+        <div class="info-card reveal">
+          <div class="info-card-header ai-header">
+            <div class="info-card-icon">🤖</div>
+            <div>
+              <h3>Artificial Intelligence (AI)</h3>
+              <p class="subtitle-small">Kecerdasan Buatan</p>
+            </div>
+          </div>
+          <p class="info-card-desc">
+            AI adalah teknologi yang memungkinkan komputer berpikir dan belajar layaknya manusia. Dengan algoritma
+            canggih dan data besar, mesin mampu memahami bahasa, mengenali wajah, bahkan membuat keputusan.
+          </p>
+          <h4>📱 Contoh dalam Kehidupan Sehari-hari</h4>
+          <ul class="styled-list">
+            <li><span>💬</span> <strong>Asisten Virtual</strong> — Siri, Google Assistant, ChatGPT</li>
+            <li><span>🎵</span> <strong>Rekomendasi Konten</strong> — Spotify, YouTube, TikTok</li>
+            <li><span>🏥</span> <strong>Diagnostik Medis</strong> — Deteksi penyakit dari foto X-Ray</li>
+            <li><span>🚗</span> <strong>Mobil Otonom</strong> — Tesla Self-Driving Technology</li>
+            <li><span>🛒</span> <strong>E-Commerce</strong> — Rekomendasi produk Tokopedia/Shopee</li>
+          </ul>
+        </div>
+
+        <!-- Cloud Card -->
+        <div class="info-card reveal">
+          <div class="info-card-header cloud-header">
+            <div class="info-card-icon">☁️</div>
+            <div>
+              <h3>Cloud Computing</h3>
+              <p class="subtitle-small">Komputasi Awan</p>
+            </div>
+          </div>
+          <p class="info-card-desc">
+            Cloud Computing adalah penyimpanan dan pengolahan data melalui internet, bukan perangkat fisik lokal.
+            Pengguna bisa mengakses file, software, dan server kapan saja dan di mana saja.
+          </p>
+          <h4>📱 Contoh dalam Kehidupan Sehari-hari</h4>
+          <ul class="styled-list">
+            <li><span>📁</span> <strong>Google Drive</strong> — Simpan file di awan</li>
+            <li><span>🎬</span> <strong>Netflix / Disney+</strong> — Streaming tanpa unduh</li>
+            <li><span>📧</span> <strong>Gmail</strong> — Email berbasis cloud</li>
+            <li><span>🎮</span> <strong>Cloud Gaming</strong> — Main game tanpa konsol mahal</li>
+            <li><span>🏢</span> <strong>SaaS</strong> — Software as a Service (Office 365)</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Dampak Positif & Negatif -->
+      <div class="impact-grid">
+        <div class="impact-box positive reveal">
+          <h3>✅ Dampak Positif</h3>
+          <ul>
+            <li>🚀 Meningkatkan efisiensi dan produktivitas kerja</li>
+            <li>🌐 Akses informasi lebih cepat dan luas</li>
+            <li>💡 Inovasi produk dan layanan lebih cepat</li>
+            <li>👩‍⚕️ Layanan kesehatan lebih akurat dan cepat</li>
+            <li>🎓 Pendidikan bisa diakses dari mana saja (e-learning)</li>
+            <li>💼 Peluang bisnis baru (startup digital)</li>
+          </ul>
+        </div>
+        <div class="impact-box negative reveal">
+          <h3>❌ Dampak Negatif</h3>
+          <ul>
+            <li>🤖 Otomatisasi menggantikan pekerjaan manusia</li>
+            <li>🔒 Risiko kebocoran data dan privasi</li>
+            <li>😰 Ketergantungan berlebihan pada teknologi</li>
+            <li>🌍 Kesenjangan digital antara kota dan desa</li>
+            <li>⚡ Konsumsi energi sangat besar (server farm)</li>
+            <li>🧠 Ancaman terhadap kreativitas manusia</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== KERJA DIGITAL ===================== -->
+  <section class="section" id="kerja-digital">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">💼 Transformasi Dunia Kerja</span>
+        <h2 class="section-title">Perubahan <span class="accent">Sistem Kerja Digital</span></h2>
+        <p class="section-desc">Revolusi Industri 4.0 merombak total cara manusia bekerja dan berkolaborasi</p>
+      </div>
+
+      <div class="work-grid">
+        <div class="work-card reveal" style="--delay:0s">
+          <div class="work-icon">🏠</div>
+          <h3>Remote Work</h3>
+          <p>Kerja dari mana saja menggunakan laptop dan koneksi internet. Platform seperti Zoom, Google Meet, dan Slack
+            memungkinkan kolaborasi tim lintas kota bahkan negara.</p>
+          <div class="work-tools">
+            <span class="tool-tag">Zoom</span>
+            <span class="tool-tag">Slack</span>
+            <span class="tool-tag">Trello</span>
+          </div>
+        </div>
+
+        <div class="work-card reveal" style="--delay:0.1s">
+          <div class="work-icon">⚡</div>
+          <h3>Otomatisasi</h3>
+          <p>Robot dan AI menggantikan pekerjaan berulang seperti perakitan, kasir, dan input data. Efisiensi meningkat
+            drastis namun lapangan kerja tradisional berkurang.</p>
+          <div class="work-tools">
+            <span class="tool-tag">RPA</span>
+            <span class="tool-tag">Machine Learning</span>
+            <span class="tool-tag">IoT</span>
+          </div>
+        </div>
+
+        <div class="work-card reveal" style="--delay:0.2s">
+          <div class="work-icon">💻</div>
+          <h3>Sistem Digital Perusahaan</h3>
+          <p>ERP, CRM, dan sistem manajemen digital menggantikan proses manual. Data tersimpan terpusat, laporan dibuat
+            otomatis, keputusan lebih cepat dan akurat.</p>
+          <div class="work-tools">
+            <span class="tool-tag">ERP</span>
+            <span class="tool-tag">CRM</span>
+            <span class="tool-tag">BI Tools</span>
+          </div>
+        </div>
+
+        <div class="work-card reveal" style="--delay:0.3s">
+          <div class="work-icon">🌐</div>
+          <h3>Ekonomi Gig / Freelance</h3>
+          <p>Platform digital seperti Fiverr, Upwork, GoJek memungkinkan siapa saja menjual jasa secara online tanpa
+            terikat satu perusahaan. Fleksibilitas tinggi.</p>
+          <div class="work-tools">
+            <span class="tool-tag">Fiverr</span>
+            <span class="tool-tag">Upwork</span>
+            <span class="tool-tag">GoJek</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="society-impact reveal">
+        <h3>📊 Dampak bagi Masyarakat & Pekerja</h3>
+        <div class="society-grid">
+          <div class="soc-item good">
+            <strong>👍 Peluang Baru</strong>
+            <p>Profesi baru muncul: Data Scientist, UI/UX Designer, Cybersecurity Expert, Content Creator, AI Engineer
+            </p>
+          </div>
+          <div class="soc-item warn">
+            <strong>⚠️ Tantangan</strong>
+            <p>Pekerja harus terus belajar skill baru (upskilling & reskilling) agar tidak tertinggal oleh otomatisasi
+            </p>
+          </div>
+          <div class="soc-item good">
+            <strong>📈 Produktivitas</strong>
+            <p>Waktu kerja lebih fleksibel, efisiensi meningkat, dan biaya operasional perusahaan berkurang signifikan
+            </p>
+          </div>
+          <div class="soc-item warn">
+            <strong>🏘️ Ketimpangan</strong>
+            <p>Masyarakat urban lebih siap beradaptasi dibanding masyarakat pedesaan yang akses teknologinya terbatas
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== CYBER CRIME ===================== -->
+  <section class="section bg-dark-section" id="cybercrime">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag danger-tag">⚠️ Ancaman Digital</span>
+        <h2 class="section-title white-title">Ancaman <span class="danger-text">Cyber Crime</span></h2>
+        <p class="section-desc light-desc">Seiring kemajuan teknologi, kejahatan siber semakin canggih dan berbahaya</p>
+      </div>
+
+      <div class="cyber-intro reveal">
+        <p>
+          <strong>Cyber Crime</strong> adalah kejahatan yang dilakukan menggunakan komputer atau internet sebagai alat,
+          sasaran, atau tempat kejahatan. Setiap hari, jutaan serangan siber terjadi di seluruh dunia.
+        </p>
+      </div>
+
+      <div class="cyber-grid">
+        <div class="cyber-card reveal" style="--delay:0s">
+          <div class="cyber-icon">🎣</div>
+          <h3>Phishing</h3>
+          <p>Penipuan melalui email, SMS, atau website palsu yang menyerupai situs asli untuk mencuri username,
+            password, dan data kartu kredit.</p>
+          <div class="cyber-example">
+            <strong>Contoh:</strong> Email palsu dari "BRI" meminta kamu login ulang
+          </div>
+        </div>
+
+        <div class="cyber-card reveal" style="--delay:0.1s">
+          <div class="cyber-icon">💻</div>
+          <h3>Hacking</h3>
+          <p>Akses ilegal ke sistem komputer, server, atau jaringan tanpa izin untuk mencuri data, merusak sistem, atau
+            memeras korban.</p>
+          <div class="cyber-example">
+            <strong>Contoh:</strong> Serangan hacker ke server BPJS Kesehatan (2021)
+          </div>
+        </div>
+
+        <div class="cyber-card reveal" style="--delay:0.2s">
+          <div class="cyber-icon">🦠</div>
+          <h3>Malware</h3>
+          <p>Software berbahaya yang menginfeksi perangkat untuk merusak sistem, mencuri data, atau memata-matai
+            aktivitas pengguna.</p>
+          <div class="cyber-example">
+            <strong>Contoh:</strong> Ransomware WannaCry yang menyerang 200.000+ komputer
+          </div>
+        </div>
+
+        <div class="cyber-card reveal" style="--delay:0.3s">
+          <div class="cyber-icon">📱</div>
+          <h3>Pencurian Data</h3>
+          <p>Pengambilan data pribadi seperti NIK, nomor kartu kredit, atau data medis secara ilegal untuk dijual di
+            dark web.</p>
+          <div class="cyber-example">
+            <strong>Contoh:</strong> Kebocoran 279 juta data penduduk Indonesia (2021)
+          </div>
+        </div>
+
+        <div class="cyber-card reveal" style="--delay:0.4s">
+          <div class="cyber-icon">😤</div>
+          <h3>Cyberbullying</h3>
+          <p>Intimidasi, pelecehan, atau penghinaan yang dilakukan melalui media sosial, pesan, atau platform online
+            kepada korban.</p>
+          <div class="cyber-example">
+            <strong>Contoh:</strong> Menebar fitnah atau foto manipulasi di media sosial
+          </div>
+        </div>
+
+        <div class="cyber-card reveal" style="--delay:0.5s">
+          <div class="cyber-icon">💰</div>
+          <h3>Social Engineering</h3>
+          <p>Manipulasi psikologis untuk mengelabui korban agar memberikan informasi rahasia atau melakukan transfer
+            uang.</p>
+          <div class="cyber-example">
+            <strong>Contoh:</strong> "OTP" yang diminta penipu yang berpura-pura jadi CS bank
+          </div>
+        </div>
+      </div>
+
+      <div class="cybercrime-impact reveal">
+        <h3>🔴 Dampak Cyber Crime bagi Pengguna Internet</h3>
+        <div class="ci-grid">
+          <div class="ci-item"><span>💸</span> Kerugian finansial jutaan bahkan miliaran rupiah</div>
+          <div class="ci-item"><span>😔</span> Trauma psikologis dan stres berkepanjangan</div>
+          <div class="ci-item"><span>🔓</span> Bocornya data pribadi yang tidak bisa ditarik kembali</div>
+          <div class="ci-item"><span>🏢</span> Reputasi perusahaan hancur akibat data breach</div>
+          <div class="ci-item"><span>⚖️</span> Proses hukum panjang dan biaya litigasi tinggi</div>
+          <div class="ci-item"><span>🌐</span> Gangguan layanan publik (RS, pemerintah, bank)</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== KEAMANAN JARINGAN ===================== -->
+  <section class="section bg-light" id="keamanan">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">🔒 Lindungi Dirimu</span>
+        <h2 class="section-title">Tips <span class="accent">Keamanan Jaringan</span></h2>
+        <p class="section-desc">Langkah-langkah praktis untuk melindungi data dan privasi digitalmu</p>
+      </div>
+
+      <div class="security-grid">
+        <div class="sec-card reveal" style="--delay:0s">
+          <div class="sec-num">01</div>
+          <div class="sec-icon">🔑</div>
+          <h3>Password Kuat</h3>
+          <p>Gunakan kombinasi huruf besar, huruf kecil, angka, dan simbol. Minimal 12 karakter. Gunakan password
+            berbeda untuk setiap akun.</p>
+          <div class="sec-tip">
+            <strong>Contoh kuat:</strong> <code>MyP@ss#2024!</code><br />
+            <strong>Contoh lemah:</strong> <code class="weak">12345678</code>
+          </div>
+        </div>
+
+        <div class="sec-card reveal" style="--delay:0.1s">
+          <div class="sec-num">02</div>
+          <div class="sec-icon">🚫</div>
+          <h3>Hindari Link Berbahaya</h3>
+          <p>Jangan klik link yang mencurigakan dari SMS, email, atau media sosial. Periksa URL dengan teliti sebelum
+            memasukkan data.</p>
+          <div class="sec-tip">
+            <strong>Ciri aman:</strong> <code>https://</code> + gembok 🔒<br />
+            <strong>Ciri bahaya:</strong> <code class="weak">http://</code> atau domain aneh
+          </div>
+        </div>
+
+        <div class="sec-card reveal" style="--delay:0.2s">
+          <div class="sec-num">03</div>
+          <div class="sec-icon">🛡️</div>
+          <h3>Antivirus & Firewall</h3>
+          <p>Instal antivirus terpercaya dan aktifkan firewall. Scan secara berkala untuk mendeteksi ancaman tersembunyi
+            di perangkatmu.</p>
+          <div class="sec-tip">
+            <strong>Rekomendasi:</strong> Windows Defender, Avast, Bitdefender
+          </div>
+        </div>
+
+        <div class="sec-card reveal" style="--delay:0.3s">
+          <div class="sec-num">04</div>
+          <div class="sec-icon">🔄</div>
+          <h3>Update Sistem Rutin</h3>
+          <p>Selalu perbarui sistem operasi dan aplikasi. Setiap update biasanya mengandung patch keamanan untuk celah
+            yang ditemukan hacker.</p>
+          <div class="sec-tip">
+            <strong>Tips:</strong> Aktifkan auto-update untuk patch keamanan otomatis
+          </div>
+        </div>
+
+        <div class="sec-card reveal" style="--delay:0.4s">
+          <div class="sec-num">05</div>
+          <div class="sec-icon">📱</div>
+          <h3>Autentikasi 2 Faktor (2FA)</h3>
+          <p>Aktifkan 2FA di semua akun penting. Meski password bocor, hacker tetap tidak bisa masuk tanpa kode
+            verifikasi dari HP-mu.</p>
+          <div class="sec-tip">
+            <strong>Tools:</strong> Google Authenticator, SMS OTP, Email verify
+          </div>
+        </div>
+
+        <div class="sec-card reveal" style="--delay:0.5s">
+          <div class="sec-num">06</div>
+          <div class="sec-icon">📶</div>
+          <h3>Hati-hati WiFi Publik</h3>
+          <p>Hindari login akun penting di WiFi publik tanpa VPN. Hacker bisa menyadap data yang dikirim di jaringan
+            tidak terenkripsi.</p>
+          <div class="sec-tip">
+            <strong>Solusi:</strong> Gunakan VPN terpercaya saat di luar rumah
+          </div>
+        </div>
+      </div>
+
+      <div class="privacy-protect reveal">
+        <h3>🛡️ Cara Melindungi Data Pribadi</h3>
+        <div class="pp-list">
+          <div class="pp-item">
+            <span class="pp-icon">✅</span>
+            <span>Jangan bagikan NIK, nomor KK, atau data KTP sembarangan di internet</span>
+          </div>
+          <div class="pp-item">
+            <span class="pp-icon">✅</span>
+            <span>Baca kebijakan privasi sebelum mendaftar di aplikasi baru</span>
+          </div>
+          <div class="pp-item">
+            <span class="pp-icon">✅</span>
+            <span>Gunakan email berbeda untuk akun penting dan akun umum</span>
+          </div>
+          <div class="pp-item">
+            <span class="pp-icon">✅</span>
+            <span>Backup data penting secara berkala ke cloud atau hard drive eksternal</span>
+          </div>
+          <div class="pp-item">
+            <span class="pp-icon">✅</span>
+            <span>Hapus akun yang sudah tidak digunakan untuk mengurangi risiko kebocoran</span>
+          </div>
+          <div class="pp-item">
+            <span class="pp-icon">✅</span>
+            <span>Waspadai aplikasi yang meminta izin berlebihan (kamera, mikrofon, kontak)</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== INFOGRAFIS ===================== -->
+  <section class="section" id="infografis">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">📊 Visual Data</span>
+        <h2 class="section-title"><span class="accent">Infografis</span> Revolusi Industri 4.0</h2>
+        <p class="section-desc">Poin-poin kunci dalam bentuk visual yang mudah dipahami</p>
+      </div>
+
+      <!-- Pilar Industri 4.0 -->
+      <div class="infographic-block reveal">
+        <h3 class="infog-title">🏛️ 4 Pilar Utama Revolusi Industri 4.0</h3>
+        <div class="pillar-grid">
+          <div class="pillar-card" style="--color: #6366f1">
+            <div class="pillar-icon">🤖</div>
+            <h4>Artificial Intelligence</h4>
+            <p>Mesin berfikir & belajar mandiri</p>
+          </div>
+          <div class="pillar-card" style="--color: #06b6d4">
+            <div class="pillar-icon">☁️</div>
+            <h4>Cloud Computing</h4>
+            <p>Komputasi berbasis internet</p>
+          </div>
+          <div class="pillar-card" style="--color: #10b981">
+            <div class="pillar-icon">📡</div>
+            <h4>Internet of Things</h4>
+            <p>Perangkat saling terhubung</p>
+          </div>
+          <div class="pillar-card" style="--color: #f59e0b">
+            <div class="pillar-icon">📊</div>
+            <h4>Big Data Analytics</h4>
+            <p>Analisis data skala besar</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Statistik -->
+      <div class="stats-block reveal">
+        <h3 class="infog-title">📈 Fakta & Angka Industri 4.0 di Indonesia</h3>
+        <div class="stats-grid">
+          <div class="stat-card">
+            <div class="stat-number" data-target="229">0</div>
+            <div class="stat-unit">Juta+</div>
+            <div class="stat-label">Pengguna Internet Indonesia (2026)</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-number" data-target="3100">0</div>
+            <div class="stat-unit">Startup+</div>
+            <div class="stat-label">Perusahaan Startup Digital di Indonesia</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-number" data-target="75">0</div>
+            <div class="stat-unit">%</div>
+            <div class="stat-label">Pekerjaan Berisiko Tergantikan Otomatisasi</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-number" data-target="14">0</div>
+            <div class="stat-unit">Unicorn+</div>
+            <div class="stat-label">Perusahaan Teknologi Bernilai > $1 Miliar</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Perbandingan Revolusi -->
+      <div class="revolution-compare reveal">
+        <h3 class="infog-title">⚡ Perbandingan 4 Revolusi Industri</h3>
+        <div class="rev-table-wrap">
+          <table class="rev-table">
+            <thead>
+              <tr>
+                <th>Revolusi</th>
+                <th>Periode</th>
+                <th>Teknologi Utama</th>
+                <th>Dampak</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><span class="rev-badge r1">1.0</span></td>
+                <td>1760–1840</td>
+                <td>Mesin uap, tekstil</td>
+                <td>Mekanisasi produksi</td>
+              </tr>
+              <tr>
+                <td><span class="rev-badge r2">2.0</span></td>
+                <td>1870–1914</td>
+                <td>Listrik, baja, minyak</td>
+                <td>Produksi massal</td>
+              </tr>
+              <tr>
+                <td><span class="rev-badge r3">3.0</span></td>
+                <td>1960–2000</td>
+                <td>Komputer, internet, elektronik</td>
+                <td>Digitalisasi</td>
+              </tr>
+              <tr class="active-row">
+                <td><span class="rev-badge r4">4.0</span></td>
+                <td>2000–Kini</td>
+                <td>AI, IoT, Cloud, Big Data, Robotik</td>
+                <td>Transformasi digital total</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- Dampak bar chart visual -->
+      <div class="chart-block reveal">
+        <h3 class="infog-title">🎯 Sektor yang Paling Terdampak Revolusi 4.0</h3>
+        <div class="bar-chart">
+          <div class="bar-item">
+            <span class="bar-label">Manufaktur</span>
+            <div class="bar-track">
+              <div class="bar-fill" style="--w: 92%; --clr: #6366f1">92%</div>
+            </div>
+          </div>
+          <div class="bar-item">
+            <span class="bar-label">Perbankan & Keuangan</span>
+            <div class="bar-track">
+              <div class="bar-fill" style="--w: 87%; --clr: #06b6d4">87%</div>
+            </div>
+          </div>
+          <div class="bar-item">
+            <span class="bar-label">Kesehatan</span>
+            <div class="bar-track">
+              <div class="bar-fill" style="--w: 80%; --clr: #10b981">80%</div>
+            </div>
+          </div>
+          <div class="bar-item">
+            <span class="bar-label">Pendidikan</span>
+            <div class="bar-track">
+              <div class="bar-fill" style="--w: 73%; --clr: #f59e0b">73%</div>
+            </div>
+          </div>
+          <div class="bar-item">
+            <span class="bar-label">Transportasi & Logistik</span>
+            <div class="bar-track">
+              <div class="bar-fill" style="--w: 68%; --clr: #ef4444">68%</div>
+            </div>
+          </div>
+          <div class="bar-item">
+            <span class="bar-label">Pertanian</span>
+            <div class="bar-track">
+              <div class="bar-fill" style="--w: 55%; --clr: #22c55e">55%</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== KESIMPULAN ===================== -->
+  <section class="section bg-conclusion" id="kesimpulan">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag light-tag">📌 Penutup</span>
+        <h2 class="section-title white-title">Kesimpulan</h2>
+        <p class="section-desc light-desc">Merangkum perjalanan teknologi dan pelajaran penting dari era digital</p>
+      </div>
+
+      <div class="conclusion-grid">
+        <div class="conc-card reveal">
+          <div class="conc-icon">🌐</div>
+          <h3>Transformasi Nyata</h3>
+          <p>Revolusi Industri 4.0 bukan sekadar tren, ini adalah perubahan fundamental cara manusia hidup, bekerja, dan
+            berinteraksi. Teknologi telah mengubah hampir semua aspek kehidupan modern.</p>
+        </div>
+        <div class="conc-card reveal">
+          <div class="conc-icon">🎓</div>
+          <h3>Pentingnya Literasi Digital</h3>
+          <p>Memahami teknologi bukan hanya tugas orang IT. Setiap individu perlu memiliki literasi digital dasar agar
+            bisa memanfaatkan peluang dan menghindari risiko di era digital.</p>
+        </div>
+        <div class="conc-card reveal">
+          <div class="conc-icon">🛡️</div>
+          <h3>Keamanan Adalah Kunci</h3>
+          <p>Di tengah kemudahan yang ditawarkan teknologi, ancaman siber terus berkembang. Setiap pengguna bertanggung
+            jawab menjaga keamanan datanya sendiri dan orang-orang di sekitarnya.</p>
+        </div>
+        <div class="conc-card reveal">
+          <div class="conc-icon">🚀</div>
+          <h3>Siap Menghadapi Masa Depan</h3>
+          <p>Generasi muda yang memahami AI, coding, keamanan siber, dan cloud computing akan memiliki keunggulan besar
+            di pasar kerja masa depan yang semakin digital.</p>
+        </div>
+      </div>
+
+      <div class="conclusion-quote reveal">
+        <blockquote>
+          "Teknologi adalah alat, bukan tujuan. Yang menentukan masa depan bukan seberapa canggih teknologinya, tetapi
+          seberapa bijak kita menggunakannya."
+        </blockquote>
+        <p class="quote-author">— Kelompok 2</p>
+      </div>
+
+      <div class="key-takeaways reveal">
+        <h3>💡 Poin-Poin Penting yang Harus Diingat</h3>
+        <div class="kt-grid">
+          <div class="kt-item">AI & Cloud Computing adalah fondasi utama era digital</div>
+          <div class="kt-item">Kerja remote dan otomatisasi mengubah pasar tenaga kerja</div>
+          <div class="kt-item">Cyber crime nyata dan bisa menimpa siapa saja</div>
+          <div class="kt-item">Password kuat + 2FA = pertahanan dasar keamanan digital</div>
+          <div class="kt-item">Update sistem dan antivirus wajib dilakukan rutin</div>
+          <div class="kt-item">Literasi digital adalah kebutuhan, bukan pilihan</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-logo">
+          <span class="logo-icon">⚙️</span>
+          <span class="logo-text">Industri <span class="accent">4.0</span></span>
+        </div>
+        <p class="footer-tagline">Memahami teknologi untuk masa depan yang lebih baik</p>
+        <div class="footer-nav">
+          <a href="#beranda">Beranda</a>
+          <a href="#ai-cloud">AI & Cloud</a>
+          <a href="#kerja-digital">Kerja Digital</a>
+          <a href="#cybercrime">Cyber Crime</a>
+          <a href="#keamanan">Keamanan</a>
+          <a href="#infografis">Infografis</a>
+          <a href="#kesimpulan">Kesimpulan</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>Proyek Pembelajaran Revolusi Industri 4.0</p>
+        <p class="footer-year">© 2026 — Dibuat oleh Kelompok 2</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to Top Button -->
+  <button class="back-to-top" id="backToTop" aria-label="Kembali ke atas">↑</button>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
